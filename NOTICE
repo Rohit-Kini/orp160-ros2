@@ -1,0 +1,27 @@
+orp160-ros2
+Copyright (c) 2026 Rohit Kini
+
+This project is released under the MIT licence (see LICENSE).
+
+Credits
+-------
+
+The model is based on the 160 mm OpenRoboticPlatform (ORP) chassis by Nikodem
+Bartnik, and on the ORP standard: the shared design rules and 20 mm hole grid
+developed by Nikodem Bartnik and the OpenRoboticPlatform community.
+
+  ORP website:   https://openroboticplatform.com/
+  Design rules:  https://openroboticplatform.com/designrules
+  Kickstarter:   https://www.kickstarter.com/projects/nikodembartnik/the-first-openroboticplatform-chassis-make-100
+
+The ORP design rules state that all parts of the ORP system are shared under
+the MIT licence.
+
+What this is not
+----------------
+
+The CAD in this repository is a fresh model, drawn from scratch. It does not
+contain Nikodem Bartnik's original design files.
+
+This is an unofficial community project. It is not affiliated with or endorsed
+by Nikodem Bartnik or OpenRoboticPlatform.

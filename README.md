@@ -4,7 +4,7 @@ Unofficial community model of the 160 mm [OpenRoboticPlatform](https://openrobot
 
 ![The assembled chassis: two yellow plates above a black base plate with two wheels](docs/orp_chassis.png)
 
-The goal is a ROS 2 robot you can simulate. So far the repository holds the CAD model and a mesh; the ROS 2 packages are still to come (see the [roadmap](#roadmap)).
+The goal is a ROS 2 robot you can simulate. So far the repository holds the CAD model and a mesh; the ROS 2 packages are still to come.
 
 ## Views
 
@@ -42,12 +42,6 @@ ros2/             ROS 2 packages (empty for now)
 - **Nikodem Bartnik and the OpenRoboticPlatform community** developed the ORP standard, including the [design rules](https://openroboticplatform.com/designrules) and the 20 mm hole grid.
 
 The CAD here is a fresh model drawn from scratch and does not contain the original design files. See [NOTICE](NOTICE) for the full credits and [CITATION.cff](CITATION.cff) to cite this work.
-
-## Roadmap
-
-- **v0.1:** Gazebo simulation
-- **v0.2:** Nav2 navigation
-- **v0.3:** Isaac Sim
 
 ## Licence
 

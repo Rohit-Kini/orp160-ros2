@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: If you use this model, please cite it and the OpenRoboticPlatform chassis it is based on.
+title: "orp160-ros2: unofficial ROS 2 model of the 160 mm OpenRoboticPlatform chassis"
+type: software
+authors:
+  - given-names: Rohit
+    family-names: Kini
+license: MIT
+repository-code: https://github.com/Rohit-Kini/orp160-ros2
+references:
+  - type: generic
+    title: OpenRoboticPlatform
+    authors:
+      - given-names: Nikodem
+        family-names: Bartnik
+      - name: OpenRoboticPlatform community
+    url: https://openroboticplatform.com/
+    license: MIT
+    notes: The ORP standard (design rules and 20 mm hole grid) this model follows.
+  - type: generic
+    title: The first OpenRoboticPlatform Chassis
+    authors:
+      - given-names: Nikodem
+        family-names: Bartnik
+    url: https://www.kickstarter.com/projects/nikodembartnik/the-first-openroboticplatform-chassis-make-100
+    year: 2024
+    notes: Kickstarter campaign for the 160 mm chassis this model is based on.

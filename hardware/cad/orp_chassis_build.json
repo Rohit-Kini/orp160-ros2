@@ -1,0 +1,2030 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "D",
+    "expression": "160 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "T",
+    "expression": "2.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "P",
+    "expression": "20 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hole_d",
+    "expression": "3.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "H1",
+    "expression": "60 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "H2",
+    "expression": "60 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "post",
+    "expression": "10 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "wheel_d",
+    "expression": "65 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "wheel_w",
+    "expression": "12 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "wheel_x",
+    "expression": "57 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "gap",
+    "expression": "2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "mot_t",
+    "expression": "18.8 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "mot_l",
+    "expression": "70 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "mot_h",
+    "expression": "22.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "shaft_off",
+    "expression": "11.3 mm"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "D",
+    "height": "T",
+    "base": [
+     0,
+     0,
+     "0"
+    ],
+    "operation": "new",
+    "body_name": "Plate_Bottom",
+    "name": "Plate_Bottom"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": "0",
+    "name": "Plate_Bottom_GridSk"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-3*P",
+     "-2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-3*P",
+     "-1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-3*P",
+     "0*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-3*P",
+     "1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-3*P",
+     "2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-2*P",
+     "-3*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-2*P",
+     "-2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-2*P",
+     "-1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-2*P",
+     "0*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-2*P",
+     "1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-2*P",
+     "2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-2*P",
+     "3*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-1*P",
+     "-3*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-1*P",
+     "-2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-1*P",
+     "-1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-1*P",
+     "0*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-1*P",
+     "1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-1*P",
+     "2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-1*P",
+     "3*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "0*P",
+     "-3*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "0*P",
+     "-2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "0*P",
+     "-1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "0*P",
+     "0*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "0*P",
+     "1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "0*P",
+     "2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "0*P",
+     "3*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "1*P",
+     "-3*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "1*P",
+     "-2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "1*P",
+     "-1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "1*P",
+     "0*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "1*P",
+     "1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "1*P",
+     "2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "1*P",
+     "3*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "2*P",
+     "-3*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "2*P",
+     "-2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "2*P",
+     "-1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "2*P",
+     "0*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "2*P",
+     "1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "2*P",
+     "2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "2*P",
+     "3*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "3*P",
+     "-2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "3*P",
+     "-1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "3*P",
+     "0*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "3*P",
+     "1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "3*P",
+     "2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "T",
+    "operation": "cut",
+    "name": "Plate_Bottom_Grid"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "D",
+    "height": "T",
+    "base": [
+     0,
+     0,
+     "T + H1"
+    ],
+    "operation": "new",
+    "body_name": "Plate_Mid",
+    "name": "Plate_Mid"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": "T + H1",
+    "name": "Plate_Mid_GridSk"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-3*P",
+     "-2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-3*P",
+     "-1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-3*P",
+     "0*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-3*P",
+     "1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-3*P",
+     "2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-2*P",
+     "-3*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-2*P",
+     "-2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-2*P",
+     "-1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-2*P",
+     "0*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-2*P",
+     "1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-2*P",
+     "2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-2*P",
+     "3*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-1*P",
+     "-3*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-1*P",
+     "-2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-1*P",
+     "-1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-1*P",
+     "0*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-1*P",
+     "1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-1*P",
+     "2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-1*P",
+     "3*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "0*P",
+     "-3*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "0*P",
+     "-2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "0*P",
+     "-1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "0*P",
+     "0*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "0*P",
+     "1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "0*P",
+     "2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "0*P",
+     "3*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "1*P",
+     "-3*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "1*P",
+     "-2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "1*P",
+     "-1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "1*P",
+     "0*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "1*P",
+     "1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "1*P",
+     "2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "1*P",
+     "3*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "2*P",
+     "-3*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "2*P",
+     "-2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "2*P",
+     "-1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "2*P",
+     "0*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "2*P",
+     "1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "2*P",
+     "2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "2*P",
+     "3*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "3*P",
+     "-2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "3*P",
+     "-1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "3*P",
+     "0*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "3*P",
+     "1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "3*P",
+     "2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "T",
+    "operation": "cut",
+    "name": "Plate_Mid_Grid"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "D",
+    "height": "T",
+    "base": [
+     0,
+     0,
+     "2*T + H1 + H2"
+    ],
+    "operation": "new",
+    "body_name": "Plate_Top",
+    "name": "Plate_Top"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": "2*T + H1 + H2",
+    "name": "Plate_Top_GridSk"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-3*P",
+     "-2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-3*P",
+     "-1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-3*P",
+     "0*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-3*P",
+     "1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-3*P",
+     "2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-2*P",
+     "-3*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-2*P",
+     "-2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-2*P",
+     "-1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-2*P",
+     "0*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-2*P",
+     "1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-2*P",
+     "2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-2*P",
+     "3*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-1*P",
+     "-3*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-1*P",
+     "-2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-1*P",
+     "-1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-1*P",
+     "0*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-1*P",
+     "1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-1*P",
+     "2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-1*P",
+     "3*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "0*P",
+     "-3*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "0*P",
+     "-2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "0*P",
+     "-1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "0*P",
+     "0*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "0*P",
+     "1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "0*P",
+     "2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "0*P",
+     "3*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "1*P",
+     "-3*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "1*P",
+     "-2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "1*P",
+     "-1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "1*P",
+     "0*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "1*P",
+     "1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "1*P",
+     "2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "1*P",
+     "3*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "2*P",
+     "-3*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "2*P",
+     "-2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "2*P",
+     "-1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "2*P",
+     "0*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "2*P",
+     "1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "2*P",
+     "2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "2*P",
+     "3*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "3*P",
+     "-2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "3*P",
+     "-1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "3*P",
+     "0*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "3*P",
+     "1*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "3*P",
+     "2*P"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "T",
+    "operation": "cut",
+    "name": "Plate_Top_Grid"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "wheel_w + 2*gap",
+    "width": "wheel_d + 2*gap + 1 mm",
+    "height": "T + 2 mm",
+    "center": [
+     "1*wheel_x",
+     "0",
+     "T/2"
+    ],
+    "operation": "cut",
+    "targets": [
+     "Plate_Bottom"
+    ],
+    "name": "WheelSlot_R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "wheel_w + 2*gap",
+    "width": "wheel_d + 2*gap + 1 mm",
+    "height": "T + 2 mm",
+    "center": [
+     "-1*wheel_x",
+     "0",
+     "T/2"
+    ],
+    "operation": "cut",
+    "targets": [
+     "Plate_Bottom"
+    ],
+    "name": "WheelSlot_L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "post",
+    "width": "post",
+    "height": "H1",
+    "center": [
+     "3*P",
+     "2*P",
+     "T + H1/2"
+    ],
+    "operation": "new",
+    "body_name": "Post_L1",
+    "name": "Post_L1"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.5 mm",
+    "height": "H1",
+    "base": [
+     "3*P",
+     "2*P",
+     "T"
+    ],
+    "operation": "cut",
+    "targets": [
+     "Post_L1"
+    ],
+    "name": "Post_L1_Bore"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "post",
+    "width": "post",
+    "height": "H1",
+    "center": [
+     "-3*P",
+     "2*P",
+     "T + H1/2"
+    ],
+    "operation": "new",
+    "body_name": "Post_L2",
+    "name": "Post_L2"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.5 mm",
+    "height": "H1",
+    "base": [
+     "-3*P",
+     "2*P",
+     "T"
+    ],
+    "operation": "cut",
+    "targets": [
+     "Post_L2"
+    ],
+    "name": "Post_L2_Bore"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "post",
+    "width": "post",
+    "height": "H1",
+    "center": [
+     "3*P",
+     "-2*P",
+     "T + H1/2"
+    ],
+    "operation": "new",
+    "body_name": "Post_L3",
+    "name": "Post_L3"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.5 mm",
+    "height": "H1",
+    "base": [
+     "3*P",
+     "-2*P",
+     "T"
+    ],
+    "operation": "cut",
+    "targets": [
+     "Post_L3"
+    ],
+    "name": "Post_L3_Bore"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "post",
+    "width": "post",
+    "height": "H1",
+    "center": [
+     "-3*P",
+     "-2*P",
+     "T + H1/2"
+    ],
+    "operation": "new",
+    "body_name": "Post_L4",
+    "name": "Post_L4"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.5 mm",
+    "height": "H1",
+    "base": [
+     "-3*P",
+     "-2*P",
+     "T"
+    ],
+    "operation": "cut",
+    "targets": [
+     "Post_L4"
+    ],
+    "name": "Post_L4_Bore"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "post",
+    "width": "post",
+    "height": "H2",
+    "center": [
+     "2*P",
+     "3*P",
+     "2*T + H1 + H2/2"
+    ],
+    "operation": "new",
+    "body_name": "Post_U1",
+    "name": "Post_U1"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.5 mm",
+    "height": "H2",
+    "base": [
+     "2*P",
+     "3*P",
+     "2*T + H1"
+    ],
+    "operation": "cut",
+    "targets": [
+     "Post_U1"
+    ],
+    "name": "Post_U1_Bore"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "post",
+    "width": "post",
+    "height": "H2",
+    "center": [
+     "-2*P",
+     "3*P",
+     "2*T + H1 + H2/2"
+    ],
+    "operation": "new",
+    "body_name": "Post_U2",
+    "name": "Post_U2"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.5 mm",
+    "height": "H2",
+    "base": [
+     "-2*P",
+     "3*P",
+     "2*T + H1"
+    ],
+    "operation": "cut",
+    "targets": [
+     "Post_U2"
+    ],
+    "name": "Post_U2_Bore"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "post",
+    "width": "post",
+    "height": "H2",
+    "center": [
+     "2*P",
+     "-3*P",
+     "2*T + H1 + H2/2"
+    ],
+    "operation": "new",
+    "body_name": "Post_U3",
+    "name": "Post_U3"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.5 mm",
+    "height": "H2",
+    "base": [
+     "2*P",
+     "-3*P",
+     "2*T + H1"
+    ],
+    "operation": "cut",
+    "targets": [
+     "Post_U3"
+    ],
+    "name": "Post_U3_Bore"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "post",
+    "width": "post",
+    "height": "H2",
+    "center": [
+     "-2*P",
+     "-3*P",
+     "2*T + H1 + H2/2"
+    ],
+    "operation": "new",
+    "body_name": "Post_U4",
+    "name": "Post_U4"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.5 mm",
+    "height": "H2",
+    "base": [
+     "-2*P",
+     "-3*P",
+     "2*T + H1"
+    ],
+    "operation": "cut",
+    "targets": [
+     "Post_U4"
+    ],
+    "name": "Post_U4_Bore"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "mot_t",
+    "width": "mot_l",
+    "height": "mot_h",
+    "center": [
+     "wheel_x - wheel_w/2 - gap - mot_t/2",
+     "mot_l/2 - shaft_off",
+     "T + mot_h/2"
+    ],
+    "operation": "new",
+    "body_name": "Motor_R",
+    "name": "Motor_R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "5.4 mm",
+    "height": "gap",
+    "axis": "X",
+    "base": [
+     "wheel_x - wheel_w/2 - gap",
+     "0",
+     "T + mot_h/2"
+    ],
+    "operation": "join",
+    "targets": [
+     "Motor_R"
+    ],
+    "name": "Shaft_R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "3 mm",
+    "width": "24 mm",
+    "height": "27 mm",
+    "center": [
+     "wheel_x - wheel_w/2 - gap - mot_t - 1.5 mm",
+     "0",
+     "T + 13.5 mm"
+    ],
+    "operation": "new",
+    "body_name": "Bracket_R",
+    "name": "Bracket_R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "wheel_x - wheel_w/2 - gap - mot_t - 3 mm - 14 mm",
+    "width": "24 mm",
+    "height": "3 mm",
+    "center": [
+     "(14 mm + wheel_x - wheel_w/2 - gap - mot_t - 3 mm)/2",
+     "0",
+     "T + 1.5 mm"
+    ],
+    "operation": "join",
+    "targets": [
+     "Bracket_R"
+    ],
+    "name": "BracketFlange_R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "hole_d",
+    "height": "3 mm",
+    "base": [
+     "P",
+     "0",
+     "T"
+    ],
+    "operation": "cut",
+    "targets": [
+     "Bracket_R"
+    ],
+    "name": "BracketHole_R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "wheel_d",
+    "height": "wheel_w",
+    "axis": "X",
+    "base": [
+     "wheel_x - wheel_w/2",
+     "0",
+     "T + mot_h/2"
+    ],
+    "operation": "new",
+    "body_name": "Wheel_R",
+    "name": "Wheel_R"
+   }
+  },
+  {
+   "command": "solid.mirror",
+   "params": {
+    "bodies": [
+     "Motor_R",
+     "Bracket_R",
+     "Wheel_R"
+    ],
+    "plane": "YZ",
+    "name": "Mirror_Drive"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Motor_R (2)",
+    "name": "Motor_L"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Bracket_R (2)",
+    "name": "Bracket_L"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "Wheel_R (2)",
+    "name": "Wheel_L"
+   }
+  },
+  {
+   "command": "solid.cone",
+   "params": {
+    "radius": "6 mm",
+    "top_radius": "12.5 mm",
+    "height": "wheel_d/2 - mot_h/2 - T",
+    "base": [
+     "0",
+     "3*P",
+     "-(wheel_d/2 - mot_h/2 - T)"
+    ],
+    "operation": "new",
+    "body_name": "Caster_F",
+    "name": "Caster_F"
+   }
+  },
+  {
+   "command": "solid.cone",
+   "params": {
+    "radius": "6 mm",
+    "top_radius": "12.5 mm",
+    "height": "wheel_d/2 - mot_h/2 - T",
+    "base": [
+     "0",
+     "-3*P",
+     "-(wheel_d/2 - mot_h/2 - T)"
+    ],
+    "operation": "new",
+    "body_name": "Caster_B",
+    "name": "Caster_B"
+   }
+  }
+ ]
+}
